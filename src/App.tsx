@@ -14,7 +14,6 @@ import Education from './components/Education';
 import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import ChatWidget from './components/ChatWidget';
 import SEOManager from './components/SEOManager';
 import InitialLoader from './components/InitialLoader';
 import AnimatedBackground from './components/AnimatedBackground';
@@ -94,8 +93,6 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-      {/* Floating Gemini AI Assistant Chat Widget */}
-      <ChatWidget />
     </div>
   );
 }
