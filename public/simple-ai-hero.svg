@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <!-- Warm Soft Cream/Beige Background -->
+  <rect width="1200" height="675" fill="#FAF7F2" />
+
+  <!-- 1. Top Bar -->
+  <g transform="translate(40, 25)">
+    <!-- Logo & Brand Name -->
+    <g transform="translate(0, 5)">
+      <!-- Smiley Icon -->
+      <circle cx="16" cy="16" r="16" fill="#EA580C" />
+      <circle cx="11" cy="12" r="2" fill="#FFFFFF" />
+      <circle cx="21" cy="12" r="2" fill="#FFFFFF" />
+      <path d="M 10 19 Q 16 25 22 19" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" fill="none" />
+
+      <text x="42" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="900" fill="#1C1917">Simple AI</text>
+      
+      <!-- 27 min read badge -->
+      <rect x="155" y="2" width="110" height="26" rx="13" fill="#F3ECE0" stroke="#E7DEC8" stroke-width="1" />
+      <text x="210" y="19" font-family="sans-serif" font-size="11" font-weight="700" fill="#78716C" text-anchor="middle">📖 27 min read</text>
+    </g>
+
+    <!-- Top Center Guide Badge -->
+    <g transform="translate(560, 60)">
+      <rect x="-115" y="-14" width="230" height="28" rx="14" fill="#F3ECE0" stroke="#E5DBC5" stroke-width="1" />
+      <text x="0" y="4" font-family="sans-serif" font-size="11" font-weight="700" fill="#C2410C" text-anchor="middle">🧔 Clay ki taraf se ek pyaara guide</text>
+    </g>
+
+    <!-- Top Right Action Controls -->
+    <g transform="translate(730, 5)">
+      <!-- Ask Clay Button -->
+      <rect x="0" y="0" width="150" height="30" rx="15" fill="#F3ECE0" stroke="#E5DBC5" stroke-width="1" />
+      <text x="75" y="19" font-family="sans-serif" font-size="11" font-weight="700" fill="#44403C" text-anchor="middle">🧔 Clay se Poochho ⌘K</text>
+
+      <!-- Music Toggle -->
+      <rect x="160" y="0" width="130" height="30" rx="15" fill="#F3ECE0" stroke="#E5DBC5" stroke-width="1" />
+      <text x="225" y="19" font-family="sans-serif" font-size="11" font-weight="700" fill="#44403C" text-anchor="middle">🔊 Pyaari dhun: OFF</text>
+
+      <!-- Sabaq Button -->
+      <rect x="300" y="0" width="80" height="30" rx="15" fill="#FED7AA" stroke="#FDBA74" stroke-width="1" />
+      <text x="340" y="19" font-family="sans-serif" font-size="11" font-weight="800" fill="#9A3412" text-anchor="middle">≡ SABAQ</text>
+    </g>
+  </g>
+
+  <!-- 2. Main Hero Title Lines -->
+  <g transform="translate(600, 210)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Inter', sans-serif">
+    <!-- Line 1 -->
+    <text x="0" y="0" font-size="64" font-weight="900" fill="#1C1917" letter-spacing="-1.5">AI koi jaadu nahi hai</text>
+    
+    <!-- Line 2 -->
+    <text x="0" y="70" font-size="64" font-weight="900" fill="#1C1917" letter-spacing="-1.5">
+      yaaron. Ye bade paimane
+    </text>
+
+    <!-- Line 3 with 'pattern matching' in Orange -->
+    <text x="0" y="140" font-size="64" font-weight="900" fill="#1C1917" letter-spacing="-1.5">
+      par <tspan fill="#EA580C">pattern matching</tspan> hai.
+    </text>
+
+    <!-- Subtitle Lines -->
+    <text x="0" y="210" font-size="18" font-weight="500" fill="#57534E">
+      Formula’aan, maths, aur mushkil words ki bilkul zaroorat nahi hai.
+    </text>
+    <text x="0" y="240" font-size="18" font-weight="500" fill="#57534E">
+      Ekdum thanda aur pyaara tareeqa ye samajhne ka ki computer duniya
+    </text>
+    <text x="0" y="270" font-size="18" font-weight="500" fill="#57534E">
+      ko kaisa dekhte aur samajhte hain.
+    </text>
+  </g>
+
+  <!-- 3. Bottom Tactile Engine Diagram Box -->
+  <g transform="translate(420, 520)">
+    <rect x="0" y="0" width="360" height="120" rx="16" fill="#F5F0E6" stroke="#E7DEC8" stroke-width="1.5" />
+    
+    <!-- Graph Nodes & Connections -->
+    <line x1="80" y1="40" x2="160" y2="70" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4" />
+    <line x1="160" y1="70" x2="260" y2="35" stroke="#CBD5E1" stroke-width="2" />
+    <line x1="260" y1="35" x2="300" y2="85" stroke="#CBD5E1" stroke-width="2" />
+
+    <circle cx="80" cy="40" r="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" />
+    <circle cx="80" cy="40" r="4" fill="#EA580C" />
+
+    <circle cx="160" cy="70" r="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" />
+    <circle cx="160" cy="70" r="4" fill="#EA580C" />
+
+    <circle cx="260" cy="35" r="10" fill="#FFFFFF" stroke="#334155" stroke-width="3" />
+    <circle cx="260" cy="35" r="4" fill="#334155" />
+
+    <circle cx="300" cy="85" r="10" fill="#FFFFFF" stroke="#334155" stroke-width="3" />
+    <circle cx="300" cy="85" r="4" fill="#334155" />
+  </g>
+
+  <!-- 4. Floating Hyderabadi Badge Bottom Right -->
+  <g transform="translate(1120, 560)">
+    <circle cx="0" cy="0" r="22" fill="#FFE4E6" stroke="#FDA4AF" stroke-width="1.5" />
+    <text x="0" y="-8" font-family="sans-serif" font-size="8" font-weight="900" fill="#E11D48" text-anchor="middle">HYD</text>
+    <text x="0" y="8" font-family="sans-serif" font-size="14" font-weight="900" fill="#E11D48" text-anchor="middle">文A</text>
+  </g>
+</svg>

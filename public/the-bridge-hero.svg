@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <!-- Deep Dark Canvas -->
+  <rect width="1200" height="675" fill="#000000" />
+
+  <!-- Center Content -->
+  <g transform="translate(600, 337.5)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    
+    <!-- Purple Pill Badge Top -->
+    <g transform="translate(0, -180)">
+      <rect x="-310" y="-22" width="620" height="44" rx="22" fill="#200B3B" stroke="#8B5CF6" stroke-width="1.5" />
+      
+      <!-- Sparkle Icon -->
+      <path d="M -280 -2 L -278 -8 L -272 -10 L -278 -12 L -280 -18 L -282 -12 L -288 -10 L -282 -8 Z" fill="#C084FC" />
+      <path d="M -272 4 L -271 1 L -268 0 L -271 -1 L -272 -4 L -273 -1 L -276 0 L -273 1 Z" fill="#C084FC" />
+      
+      <text x="15" y="5" font-size="15" font-weight="600" fill="#E9D5FF">Aapke liye — ek complete roadmap. Har stack, har AI concept, sab ek hi page pe.</text>
+    </g>
+
+    <!-- Main Title Heading -->
+    <g transform="translate(0, 20)">
+      <!-- First Line -->
+      <text x="0" y="-30" font-size="92" font-weight="900" fill="#FFFFFF" letter-spacing="-2">
+        The Complete <tspan fill="#A855F7">Tech &amp; AI</tspan>
+      </text>
+      <!-- Second Line -->
+      <text x="0" y="80" font-size="92" font-weight="900" fill="#FFFFFF" letter-spacing="-2">
+        Learning Guide
+      </text>
+    </g>
+
+    <!-- Subtitle Tags -->
+    <text x="0" y="210" font-size="22" font-weight="500" fill="#9CA3AF" letter-spacing="0.5">
+      Programming  •  AI/ML  •  Data Science  •  Design  •  Free Tools
+    </text>
+
+  </g>
+</svg>

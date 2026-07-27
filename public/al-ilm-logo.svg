@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#ffffff" />
+
+  <g transform="translate(0, 20)">
+    <!-- 1. Outer Dark Navy Layer (Bottom Base) -->
+    <path d="M 400 520 L 150 380 L 150 230 L 200 230 L 200 350 L 400 460 L 600 350 L 600 230 L 650 230 L 650 380 Z" fill="#132043" />
+
+    <!-- 2. Middle Green Layer -->
+    <path d="M 400 480 L 180 360 L 180 200 L 220 200 L 220 330 L 400 430 L 580 330 L 580 200 L 620 200 L 620 360 Z" fill="#0F6B43" />
+
+    <!-- 3. Golden Yellow Outer Page Borders -->
+    <!-- Left Yellow Arched Spine & Border -->
+    <path d="M 400 445 L 200 315 L 200 170 C 280 200 350 250 400 280 C 350 240 270 180 220 160 L 220 300 L 400 410 Z" fill="#F1B217" />
+    <!-- Right Yellow Arched Spine & Border -->
+    <path d="M 400 445 L 600 315 L 600 170 C 520 200 450 250 400 280 C 450 240 530 180 580 160 L 580 300 L 400 410 Z" fill="#F1B217" />
+
+    <!-- 4. Inner White Open Book Pages -->
+    <!-- Left White Page -->
+    <path d="M 395 285 C 330 245 260 200 215 170 C 210 270 210 290 215 305 C 260 335 330 380 395 425 Z" fill="#FFFFFF" stroke="#F1B217" stroke-width="2" />
+    <!-- Right White Page -->
+    <path d="M 405 285 C 470 245 540 200 585 170 C 590 270 590 290 585 305 C 540 335 470 380 405 425 Z" fill="#FFFFFF" stroke="#F1B217" stroke-width="2" />
+
+    <!-- 5. Page Text Lines (Dark Navy / Dark Slate) -->
+    <!-- Left Page Lines -->
+    <path d="M 250 220 C 300 240 340 260 380 280" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 245 242 C 298 262 338 282 380 305" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 240 265 C 295 285 335 305 380 330" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 238 288 C 292 308 332 328 380 355" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 235 311 C 290 331 330 351 380 380" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+
+    <!-- Right Page Lines -->
+    <path d="M 550 220 C 500 240 460 260 420 280" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 555 242 C 502 262 462 282 420 305" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 560 265 C 505 285 465 305 420 330" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 562 288 C 508 308 468 328 420 355" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M 565 311 C 510 331 470 351 420 380" stroke="#132043" stroke-width="3.5" stroke-linecap="round" fill="none" />
+
+    <!-- 6. Navy Feather / Quill Pen -->
+    <!-- Positioned top right near (550, 100) pointing towards (520, 220) -->
+    <g transform="translate(530, 80) rotate(-28)">
+      <!-- Main Quill Vane (Feather Body) -->
+      <path d="M 0 120 C -25 70 -20 20 50 0 C 35 35 30 70 20 120 C 12 110 5 105 0 120 Z" fill="#132043" />
+      <!-- Feather Cuts / Vane Cuts -->
+      <path d="M 15 30 L -5 45 M 25 55 L 5 70 M 30 80 L 10 95" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+      <!-- Quill Shaft / Nib -->
+      <path d="M 5 110 L -15 160 L -12 162 L 12 115 Z" fill="#132043" />
+      <path d="M -15 160 L -22 178 L -18 178 L -12 162 Z" fill="#132043" />
+    </g>
+  </g>
+</svg>

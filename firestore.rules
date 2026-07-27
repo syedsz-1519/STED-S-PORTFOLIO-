@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Public analytics document (global visitor count)
+    match /analytics/{documentId} {
+      // Allow public read access to the global analytics doc
+      allow read: if documentId == 'global';
+      
+      // Allow any visitor to initialize views, restricting the shape strictly
+      allow create: if documentId == 'global' 
+        && request.resource.data.keys().hasAll(['views']) 
+        && request.resource.data.keys().size() == 1 
+        && request.resource.data.views is number
+        && request.resource.data.views >= 0;
+
+      // Allow any visitor to increment views, ensuring that the field only increases
+      allow update: if documentId == 'global'
+        && request.resource.data.keys().hasAll(['views'])
+        && request.resource.data.keys().size() == 1
+        && request.resource.data.views is number
+        && request.resource.data.views >= resource.data.views;
+    }
+  }
+}

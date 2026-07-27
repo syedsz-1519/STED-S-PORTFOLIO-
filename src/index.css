@@ -1,0 +1,473 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --kimi-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --kimi-font-mono: "JetBrains Mono", "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, monospace;
+  --kimi-color-text-primary: #1a1a1a;
+  --kimi-color-text-secondary: #4a4a4a;
+  --kimi-color-text-tertiary: #8a8a8a;
+  --kimi-color-text-quaternary: #b0b0b0;
+  --kimi-color-surface: #F9F9F6;
+  --kimi-color-surface-muted: #f4f4f1;
+  --kimi-color-surface-raised: #ffffff;
+  --kimi-color-surface-strong: #e8e8e8;
+  --kimi-color-border: #e0e0e0;
+  --kimi-color-danger: #dc2626;
+  --kimi-color-positive: #16a34a;
+  --kimi-color-warning: #d97706;
+  --kimi-color-accent: #1B4FFF;
+}
+
+[data-theme="dark"] {
+  --kimi-color-text-primary: #f0f0f0;
+  --kimi-color-text-secondary: #b0b0b0;
+  --kimi-color-text-tertiary: #808080;
+  --kimi-color-text-quaternary: #606060;
+  --kimi-color-surface: #0a0a0a;
+  --kimi-color-surface-muted: #141414;
+  --kimi-color-surface-raised: #1a1a1a;
+  --kimi-color-surface-strong: #2a2a2a;
+  --kimi-color-border: #2a2a2a;
+  --kimi-color-accent: #4D76FF;
+
+  /* Theme color mapping overrides for Tailwind utility classes */
+  .bg-white, .bg-surface-raised {
+    background-color: var(--kimi-color-surface-raised) !important;
+  }
+  
+  .text-gray-900, .text-text-primary {
+    color: var(--kimi-color-text-primary) !important;
+  }
+  
+  .text-gray-800, .text-gray-700, .text-text-secondary {
+    color: var(--kimi-color-text-secondary) !important;
+  }
+  
+  .text-gray-600, .text-gray-500 {
+    color: var(--kimi-color-text-tertiary) !important;
+  }
+  
+  .text-gray-400 {
+    color: var(--kimi-color-text-quaternary) !important;
+  }
+  
+  .border-gray-100, .border-gray-200, .border-gray-300, .border-gray-200\/50, .border-gray-200\/60, .border-gray-100\/50, .border-gray-200\/40 {
+    border-color: var(--kimi-color-border) !important;
+  }
+  
+  .bg-gray-50, .bg-gray-100, .bg-\[\#fbfbf9\], .bg-\[\#F9F9F6\], .bg-\[\#f4f4f2\], .bg-\[\#F4F4F1\] {
+    background-color: var(--kimi-color-surface-muted) !important;
+  }
+}
+
+@theme {
+  --font-sans: var(--kimi-font-sans);
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Space Grotesk", sans-serif;
+  --font-mono: var(--kimi-font-mono);
+
+  --color-primary: var(--kimi-color-accent);
+  --color-primary-hover: var(--kimi-color-text-primary);
+  --color-surface-bg: var(--kimi-color-surface);
+  --color-surface-muted: var(--kimi-color-surface-muted);
+  --color-surface-raised: var(--kimi-color-surface-raised);
+  --color-surface-strong: var(--kimi-color-surface-strong);
+  --color-border-subtle: var(--kimi-color-border);
+  --color-text-primary: var(--kimi-color-text-primary);
+  --color-text-secondary: var(--kimi-color-text-secondary);
+}
+
+@layer base {
+  body {
+    @apply font-sans text-[var(--color-text-primary)] selection:bg-[var(--color-primary)]/10 selection:text-[var(--color-primary)] antialiased overflow-x-hidden;
+    background-color: var(--kimi-color-surface);
+    background-image: radial-gradient(rgba(27, 79, 255, 0.02) 1.5px, transparent 1.5px);
+    background-size: 32px 32px;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F4F1;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(27, 79, 255, 0.12);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(27, 79, 255, 0.3);
+}
+
+/* No scrollbar helper */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Premium Claymorphic Card Classes */
+.skeuo-card {
+  background: var(--kimi-color-surface-raised);
+  border: 1px solid var(--kimi-color-border);
+  border-radius: 24px;
+  box-shadow: 
+    0 16px 36px -12px rgba(0, 0, 0, 0.08),
+    0 4px 12px -2px rgba(0, 0, 0, 0.02),
+    inset 1px 1px 1px rgba(255, 255, 255, 0.1),
+    inset -1px -1px 1px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skeuo-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  border-color: var(--kimi-color-text-quaternary);
+  box-shadow: 
+    0 28px 56px -16px rgba(0, 0, 0, 0.14),
+    0 8px 24px -4px rgba(0, 0, 0, 0.04),
+    inset 1px 1px 1px rgba(255, 255, 255, 0.15),
+    inset -1px -1px 1px rgba(0, 0, 0, 0.15);
+}
+
+/* Claymorphic Input Classes */
+.skeuo-input, .clay-input {
+  background: var(--kimi-color-surface-muted);
+  border: 1px solid var(--kimi-color-border);
+  border-radius: 14px;
+  box-shadow: 
+    inset 2px 2px 6px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skeuo-input:focus, .clay-input:focus {
+  background: var(--kimi-color-surface-raised);
+  border-color: var(--kimi-color-accent);
+  box-shadow: 
+    0 0 0 4px rgba(27, 79, 255, 0.08),
+    inset 1px 1px 3px rgba(0, 0, 0, 0.02);
+  outline: none;
+}
+
+/* Claymorphic Button Classes */
+.clay-btn {
+  border-radius: 14px;
+  box-shadow: 
+    0 8px 20px -4px rgba(27, 79, 255, 0.18),
+    inset 2.5px 2.5px 4px rgba(255, 255, 255, 0.35),
+    inset -2.5px -2.5px 4px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.clay-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 12px 28px -6px rgba(27, 79, 255, 0.28),
+    inset 3px 3px 6px rgba(255, 255, 255, 0.45),
+    inset -3px -3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.clay-btn:active {
+  transform: translateY(1px);
+  box-shadow: 
+    0 3px 8px -2px rgba(27, 79, 255, 0.12),
+    inset 1px 1px 3px rgba(0, 0, 0, 0.18),
+    inset -1px -1px 3px rgba(255, 255, 255, 0.25);
+}
+
+.pulse-dot {
+  position: relative;
+  display: inline-flex;
+  height: 8px;
+  width: 8px;
+  border-radius: 9999px;
+  background-color: #10b981;
+}
+
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border-radius: 9999px;
+  background-color: #10b981;
+  opacity: 0.75;
+  animation: pulse-ring 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  75%, 100% {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+
+@keyframes cursor-blink {
+  50% { opacity: 0; }
+}
+
+.cursor-blink {
+  animation: cursor-blink 0.8s step-end infinite;
+}
+
+/* Premium CSS-only fade-up scroll animations */
+.premium-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1.4s cubic-bezier(0.16, 1, 0.3, 1), transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.premium-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Premium hardware-accelerated background drift animations */
+@keyframes drift-slow-1 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(60px, -90px) scale(1.15);
+  }
+  66% {
+    transform: translate(-40px, 40px) scale(0.9);
+  }
+}
+
+@keyframes drift-slow-2 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(-80px, 80px) scale(1.1);
+  }
+}
+
+@keyframes drift-slow-3 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  40% {
+    transform: translate(100px, 60px) scale(0.95);
+  }
+  80% {
+    transform: translate(-60px, -40px) scale(1.05);
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 0.12;
+  }
+  50% {
+    opacity: 0.22;
+  }
+}
+
+.animate-drift-1 {
+  animation: drift-slow-1 25s infinite alternate ease-in-out;
+}
+
+.animate-drift-2 {
+  animation: drift-slow-2 30s infinite alternate ease-in-out;
+}
+
+.animate-drift-3 {
+  animation: drift-slow-3 22s infinite alternate ease-in-out;
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 8s infinite ease-in-out;
+}
+
+/* Premium Scroll-Progress Parallax Classes */
+.parallax-slow {
+  transform: translateY(var(--parallax-y-slow, 0px));
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.parallax-normal {
+  transform: translateY(var(--parallax-y, 0px));
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.parallax-fast {
+  transform: translateY(var(--parallax-y-fast, 0px));
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+/* Premium PDF / Print Styling */
+@media print {
+  /* Set explicit professional page dimensions and margins */
+  @page {
+    size: letter portrait;
+    margin: 1.6cm 1.4cm 1.6cm 1.4cm;
+  }
+
+  /* Hide all strictly interactive, fixed, or decorative components */
+  nav,
+  footer,
+  button,
+  canvas,
+  iframe,
+  #ai-assistant-widget,
+  .print\:hidden,
+  .hidden-on-print,
+  a[href^="#"],
+  .pulse-dot,
+  .fixed,
+  .pointer-events-none,
+  [class*="blur-"],
+  [class*="bg-primary/3"],
+  [class*="bg-primary/5"] {
+    display: none !important;
+  }
+
+  /* Reset body and section backgrounds to pure white for crisp paper contrast */
+  html, body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.5 !important;
+    overflow: visible !important;
+    width: 100% !important;
+  }
+
+  /* Override interactive transitions and scroll reveal states */
+  .premium-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  /* Layout and spacing optimization for page margins */
+  main {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  section {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+    background: #FFFFFF !important;
+    page-break-inside: auto !important;
+    border-bottom: 1px solid #E5E7EB !important;
+  }
+
+  /* Add logical page breaks for clean chapter-like flow */
+  #projects, 
+  #skills, 
+  #education {
+    page-break-before: always;
+  }
+
+  /* Projects infinite track grid override on print: Convert carousel to clean vertical grid */
+  #projects .will-change-transform {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 1.5rem !important;
+    padding: 1rem 0 !important;
+    transform: none !important;
+  }
+
+  /* Projects viewport wrapper override on print */
+  #projects .overflow-hidden,
+  #projects .w-full {
+    overflow: visible !important;
+  }
+
+  /* Force project cards to size cleanly inside the printed grid */
+  #projects .w-\[280px\],
+  #projects .md\:w-\[320px\],
+  #projects .flex-shrink-0 {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex-shrink: 1 !important;
+    transform: none !important;
+    box-shadow: none !important;
+    border: 1px solid #D1D5DB !important;
+    background: #FFFFFF !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Hide overlays on the edges of the projects carousel */
+  #projects .bg-gradient-to-r,
+  #projects .bg-gradient-to-l {
+    display: none !important;
+  }
+
+  /* Reset Hero min-height to prevent massive empty pages */
+  #hero {
+    min-height: auto !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  /* Restructure Contact on print: Hide form column, expand direct info column to full width */
+  #contact .grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  #contact .md\:col-span-5 {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  #contact .md\:col-span-7 {
+    display: none !important; /* Hide the email input form completely */
+  }
+
+  /* Ensure card designs don't use high-density shadows or custom gradients on paper */
+  .skeuo-card, 
+  .rounded-2xl, 
+  .rounded-xl {
+    box-shadow: none !important;
+    border: 1px solid #D1D5DB !important;
+    background: #FFFFFF !important;
+    transform: none !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Ensure text is completely high contrast black/charcoal */
+  h1, h2, h3, h4, h5, h6 {
+    color: #000000 !important;
+    page-break-after: avoid !important;
+  }
+
+  p, span, li, div {
+    color: #374151 !important;
+  }
+
+  /* High contrast accents for printed labels */
+  .text-primary, .text-\[\#1B4FFF\] {
+    color: #0038D1 !important;
+  }
+
+  /* Clean print layout for standard links */
+  a {
+    text-decoration: none !important;
+    color: #111111 !important;
+  }
+
+  /* Clean up contact forms/boxes for ink saving in case some input shows up */
+  input, textarea, select {
+    display: none !important;
+  }
+}
+
+

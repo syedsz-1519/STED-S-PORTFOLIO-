@@ -1,0 +1,18 @@
+{
+  "collections": {
+    "analytics": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "views": { "type": "number" }
+        },
+        "required": ["views"]
+      },
+      "documents": {
+        "global": {
+          "views": 342
+        }
+      }
+    }
+  }
+}

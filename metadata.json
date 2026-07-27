@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Syed Shahnawaz Portfolio",
+  "description": "Premium, production-ready personal portfolio website for Syed Shahnawaz - AI/ML Developer \u0026 Full-Stack Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

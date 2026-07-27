@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <!-- Clean Off-White Background -->
+  <rect width="1200" height="675" fill="#F8FAFC" />
+
+  <!-- Subtle Radial Glow in Center -->
+  <circle cx="600" cy="337.5" r="300" fill="#E2E8F0" opacity="0.4" />
+
+  <!-- Carved Wooden Rehal (Qur'an Stand) Graphic -->
+  <g transform="translate(600, 240)">
+    <!-- Base Shadow -->
+    <ellipse cx="0" cy="115" rx="190" ry="22" fill="#CBD5E1" opacity="0.6" />
+
+    <!-- Left Arm Structure -->
+    <path d="M -160 80 L -20 -40 L 40 -10 L -90 100 Z" fill="#1E293B" />
+    <path d="M -160 80 L -140 95 L -20 15 L -20 -40 Z" fill="#0F172A" />
+
+    <!-- Right Arm Structure (Intersecting X) -->
+    <path d="M 160 80 L 20 -40 L -40 -10 L 90 100 Z" fill="#334155" />
+    <path d="M 160 80 L 140 95 L 20 15 L 20 -40 Z" fill="#1E293B" />
+
+    <!-- Intricate Pattern Detailing on Rahl Surface -->
+    <path d="M -130 65 L -30 -15 M -110 75 L -10 5 M -90 85 L 10 25" stroke="#475569" stroke-width="2" stroke-dasharray="4 4" opacity="0.6" />
+    <path d="M 130 65 L 30 -15 M 110 75 L 10 5 M 90 85 L -10 25" stroke="#64748B" stroke-width="2" stroke-dasharray="4 4" opacity="0.6" />
+  </g>
+
+  <!-- Typography: T I L A W A -->
+  <g transform="translate(600, 450)" text-anchor="middle">
+    <!-- Brand Title with Spaced Tracking -->
+    <text x="0" y="0" font-family="'Cinzel', 'Playfair Display', serif" font-size="52" font-weight="900" fill="#0F172A" letter-spacing="16">
+      T I L A W A
+    </text>
+
+    <!-- Subtitle: A Journey from IQRA to TILAWA -->
+    <text x="0" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="20" font-weight="600" fill="#475569" letter-spacing="2">
+      A Journey from IQRA to TILAWA
+    </text>
+
+    <!-- Multi-lingual Badge Pills -->
+    <g transform="translate(0, 95)" font-family="sans-serif" font-size="11" font-weight="700">
+      <rect x="-240" y="-14" width="140" height="28" rx="14" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1" />
+      <text x="-170" y="4" fill="#334155">🇮🇳 Native Languages</text>
+
+      <rect x="-80" y="-14" width="160" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+      <text x="0" y="4" fill="#FFFFFF">📖 Qur'anic Arabic EdTech</text>
+
+      <rect x="90" y="-14" width="150" height="28" rx="14" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1" />
+      <text x="165" y="4" fill="#334155">⚡ In Development</text>
+    </g>
+  </g>
+</svg>
