@@ -1,30 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { personalInfo } from '../data';
-import { Menu, X, Terminal, MessageSquare, Sun, Moon } from 'lucide-react';
+import { Menu, X, Terminal, MessageSquare } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
-
-  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
-    if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('theme');
-      if (saved === 'light' || saved === 'dark') return saved;
-      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
-    return 'light';
-  });
-
-  useEffect(() => {
-    document.body.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
-  }, [theme]);
-
-  const toggleTheme = () => {
-    setTheme(prev => prev === 'light' ? 'dark' : 'light');
-  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -110,16 +92,6 @@ export default function Navbar() {
               </a>
             ))}
 
-            {/* Theme Toggle Button */}
-            <button
-              onClick={toggleTheme}
-              id="theme-toggle-btn"
-              className="p-2.5 rounded-xl border border-gray-200/50 dark:border-gray-800 bg-surface-raised text-[var(--kimi-color-text-secondary)] hover:text-primary transition-all cursor-pointer shadow-sm focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none flex items-center justify-center"
-              aria-label="Toggle theme"
-            >
-              {theme === 'light' ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4 text-amber-400" />}
-            </button>
-
             {/* Quick action blue Connect button */}
             <a
               href="#contact"
@@ -133,16 +105,6 @@ export default function Navbar() {
 
           {/* Mobile Menu Trigger */}
           <div className="flex items-center gap-3 md:hidden">
-            {/* Mobile Theme Toggle */}
-            <button
-              onClick={toggleTheme}
-              id="mobile-theme-toggle-btn-direct"
-              className="p-2 rounded-lg border border-gray-200 bg-surface-raised text-gray-500 hover:text-primary cursor-pointer shadow-sm focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none"
-              aria-label="Toggle theme"
-            >
-              {theme === 'light' ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4 text-amber-400" />}
-            </button>
-
             <button
               onClick={() => setIsOpen(!isOpen)}
               id="mobile-nav-toggle"
